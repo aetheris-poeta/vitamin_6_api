@@ -1,0 +1,40 @@
+html {
+    font: Arial, sans-serif;
+}
+
+h1, h2 {
+    font-family: Papyrus, fantasy;
+    color: purple;
+}
+
+li {
+  display: inline-block;
+  margin: 0; 
+  font-size: 0; 
+}
+
+li a {
+  display: inline-block;
+  font-size: 16px; 
+  padding: 16px;
+  text-decoration: none;
+  color: black;
+  background-color: gray;
+}
+
+li a:hover {
+  background-color: #AAA;
+}
+
+footer {
+  background-color: #DDD;
+  color: #555;
+  text-align: center;
+  padding: 16px;
+}
+
+
+
+
+
+
